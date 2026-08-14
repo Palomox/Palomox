@@ -8,7 +8,5 @@ My latest plugin is [LucyBlocks](https://github.com/Palomox/LucyBlocks), a simpl
 
 # My GitHub stats:
 <p align="center">
-  
-|[![Palomox's github stats](https://github-readme-stats.vercel.app/api?username=palomox&theme=gruvbox)](https://github.com/anuraghazra/github-readme-stats)|[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=palomox&theme=gruvbox)](https://github.com/anuraghazra/github-readme-stats)|
-|---|---|
+[![Palomox's github stats](https://github-stats-extended.vercel.app/api?username=palomox&show_icons=true&include_all_commits=true)]
 </p>
