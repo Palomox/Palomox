@@ -8,6 +8,15 @@ The one web-app I keep maintaining and using is [Calendarium](https://github.com
 
 If you work with BIM models, you may be interested in [``plcsv``](https://github.com/Palomox/plcsv). It parses an XML file exported from ProjectLibre into a CSV file that you can directly import in Navisworks' TimeLiner to add a fourth dimension to your model.
 
-# My GitHub stats:
-<p align="center">
-![GitHub Stats Extended panel](https://github-stats-extended.vercel.app/api?username=palomox&show_icons=true&include_all_commits=true)
+<div align="center">
+  <h1>My GitHub stats</h1>
+  <a href="https://github-stats-extended.vercel.app/api?username=Palomox">
+    <picture>
+      <source
+        srcset="https://github-stats-extended.vercel.app/api?username=Palomox&theme=dark_github&show_icons=true&include_all_commits=true)"
+        media="(prefers-color-scheme: dark)"
+      />
+      <img src="https://github-stats-extended.vercel.app/api?username=palomox&theme=light_github&show_icons=true&include_all_commits=true)" />
+    </picture>
+  </a>
+</div>
